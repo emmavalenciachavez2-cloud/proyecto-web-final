@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sitio web adaptable de servicios tecnológicos y soluciones digitales con enfoque en accesibilidad y usabilidad.">
+  <title>TechNova Soluciones | Servicios Digitales y Soporte TI</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Hoja de estilos personalizada (misma carpeta que index.html) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Enlace de salto para accesibilidad con teclado -->
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <!-- Encabezado y Barra de Navegación Adaptable -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#inicio">
+          TechNova <span class="text-info">TI</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir o cerrar menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#servicios">Servicios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#nosotros">Nosotros</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#planes">Planes</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link btn btn-info text-dark fw-semibold ms-lg-3 px-3 mt-2 mt-lg-0" href="#contacto">Contacto</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Contenido Principal -->
+  <main id="contenido-principal">
+
+    <!-- Sección Hero / Presentación -->
+    <section id="inicio" class="hero-section text-white py-5">
+      <div class="container py-4">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <span class="badge bg-info text-dark mb-2 px-3 py-2">Soporte e Infraestructura Digital</span>
+            <h1 class="display-5 fw-bold mb-3">Soluciones tecnológicas claras, rápidas y seguras para tu proyecto</h1>
+            <p class="lead mb-4">
+              Optimizamos redes domésticas, entornos de virtualización y desarrollo web moderno con estándares de calidad, rendimiento y accesibilidad.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#servicios" class="btn btn-info btn-lg text-dark fw-semibold">Explorar servicios</a>
+              <a href="#contacto" class="btn btn-outline-light btn-lg">Solicitar asesoría</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <figure class="mb-0 text-center">
+              <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80"
+                class="img-fluid rounded-4 shadow"
+                alt="Placa electrónica y componentes tecnológicos representando infraestructura de redes y sistemas">
+              <figcaption class="small text-light-emphasis mt-2">Infraestructura optimizada para entornos personales y académicos.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">Nuestros Servicios</h2>
+          <p class="text-muted mx-auto max-w-600">
+            Diseñamos soluciones adaptadas a tus necesidades técnicas con soporte continuo y documentación clara.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 border-0 shadow-sm servicio-card">
+              <div class="card-body p-4">
+                <div class="icono-servicio mb-3" aria-hidden="true">01</div>
+                <h3 class="h5 card-title fw-bold">Redes LAN y Wi-Fi</h3>
+                <p class="card-text text-secondary">
+                  Configuración de routers inalámbricos, asignación DHCP, seguridad WPA2/WPA3 e integración de impresoras compartidas en red.
+                </p>
+              </div>
+              <div class="card-footer bg-transparent border-0 px-4 pb-4">
+                <a href="#contacto" class="btn btn-outline-primary btn-sm">Consultar servicio</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 border-0 shadow-sm servicio-card">
+              <div class="card-body p-4">
+                <div class="icono-servicio mb-3" aria-hidden="true">02</div>
+                <h3 class="h5 card-title fw-bold">Virtualización de Sistemas</h3>
+                <p class="card-text text-secondary">
+                  Implementación de máquinas virtuales en VirtualBox o VMware con gestión eficiente de CPU, memoria RAM y modos de red.
+                </p>
+              </div>
+              <div class="card-footer bg-transparent border-0 px-4 pb-4">
+                <a href="#contacto" class="btn btn-outline-primary btn-sm">Consultar servicio</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 border-0 shadow-sm servicio-card">
+              <div class="card-body p-4">
+                <div class="icono-servicio mb-3" aria-hidden="true">03</div>
+                <h3 class="h5 card-title fw-bold">Diseño Web Adaptable</h3>
+                <p class="card-text text-secondary">
+                  Maquetación semántica con HTML5, hojas de estilo CSS3 y Bootstrap para garantizar una experiencia fluida en cualquier dispositivo.
+                </p>
+              </div>
+              <div class="card-footer bg-transparent border-0 px-4 pb-4">
+                <a href="#contacto" class="btn btn-outline-primary btn-sm">Consultar servicio</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Nosotros -->
+    <section id="nosotros" class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <img
+              src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80"
+              class="img-fluid rounded-4 shadow-sm"
+              alt="Equipo de desarrollo trabajando frente a computadoras portátiles">
+          </div>
+          <div class="col-lg-6">
+            <h2 class="fw-bold mb-3">Enfoque en Accesibilidad y Usabilidad</h2>
+            <p class="text-secondary">
+              Cada proyecto se construye priorizando la claridad visual, navegación intuitiva por teclado, contraste adecuado y compatibilidad con móviles, tabletas y computadoras de escritorio.
+            </p>
+            <ul class="list-group list-group-flush mb-4">
+              <li class="list-group-item px-0"><strong>Estructura semántica:</strong> Código ordenado y comprensible para lectores de pantalla.</li>
+              <li class="list-group-item px-0"><strong>Diseño fluido:</strong> Rejilla adaptable que evita desplazamientos horizontales.</li>
+              <li class="list-group-item px-0"><strong>Interacción clara:</strong> Botones, enlaces y formularios con estados visibles al enfocar.</li>
+            </ul>
+            <a href="#planes" class="btn btn-dark">Ver modalidades disponibles</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Planes -->
+    <section id="planes" class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Comparativa de Modalidades</h2>
+          <p class="text-muted">Elige el nivel de acompañamiento adecuado para tu proyecto académico o personal.</p>
+        </div>
+
+        <div class="table-responsive shadow-sm rounded-3 bg-white">
+          <table class="table table-hover align-middle mb-0">
+            <caption class="visually-hidden">Tabla comparativa de planes de soporte y desarrollo</caption>
+            <thead class="table-dark">
+              <tr>
+                <th scope="col">Característica</th>
+                <th scope="col">Básico</th>
+                <th scope="col">Estándar</th>
+                <th scope="col">Integral</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Diagnóstico inicial</th>
+                <td>Incluido</td>
+                <td>Incluido</td>
+                <td>Incluido</td>
+              </tr>
+              <tr>
+                <th scope="row">Diseño web adaptable</th>
+                <td>1 página</td>
+                <td>Hasta 4 secciones</td>
+                <td>Sitio completo</td>
+              </tr>
+              <tr>
+                <th scope="row">Revisión de accesibilidad</th>
+                <td>Básica</td>
+                <td>Completa</td>
+                <td>Completa + Informe</td>
+              </tr>
+              <tr>
+                <th scope="row">Soporte técnico</th>
+                <td>Correo electrónico</td>
+                <td>Chat y correo</td>
+                <td>Prioritario 24/7</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="card border-0 shadow-sm p-4 p-md-5">
+              <h2 class="fw-bold mb-2">Contáctanos</h2>
+              <p class="text-muted mb-4">Completa el formulario y te responderemos a la brevedad.</p>
+
+              <div id="mensaje-estado" class="alert alert-success d-none" role="alert" aria-live="polite"></div>
+
+              <form id="form-contacto" action="#contacto" method="get">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="nombre" class="form-label fw-semibold">Nombre completo <span class="text-danger" aria-hidden="true">*</span></label>
+                    <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Ej. Ana Torres" required>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="correo" class="form-label fw-semibold">Correo electrónico <span class="text-danger" aria-hidden="true">*</span></label>
+                    <input type="email" class="form-control" id="correo" name="correo" placeholder="nombre@ejemplo.com" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="servicio" class="form-label fw-semibold">Servicio de interés</label>
+                    <select class="form-select" id="servicio" name="servicio">
+                      <option value="Redes LAN y Wi-Fi">Configuración de Redes LAN / Wi-Fi</option>
+                      <option value="Virtualización de Sistemas">Virtualización y Máquinas Virtuales</option>
+                      <option value="Diseño Web Adaptable" selected>Diseño y Desarrollo Web Adaptable</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="mensaje" class="form-label fw-semibold">Mensaje o consulta <span class="text-danger" aria-hidden="true">*</span></label>
+                    <textarea class="form-control" id="mensaje" name="mensaje" rows="4" placeholder="Describe brevemente lo que necesitas..." required></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="terminos" name="terminos" required>
+                      <label class="form-check-label" for="terminos">
+                        Acepto el tratamiento de mis datos para recibir respuesta a esta consulta.
+                      </label>
+                    </div>
+                  </div>
+
+                  <div class="col-12 mt-4">
+                    <button type="submit" class="btn btn-primary btn-lg px-4">Enviar consulta</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+ 
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Manejo limpio del envío en entorno estático -->
+  <script>
+    (function () {
+      const form = document.getElementById('form-contacto');
+      const estado = document.getElementById('mensaje-estado');
+
+      if (!form || !estado) return;
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        if (!form.checkValidity()) {
+          form.reportValidity();
+          return;
+        }
+
+        const nombre = document.getElementById('nombre').value.trim();
+        const servicio = document.getElementById('servicio').value;
+
+        estado.textContent = `¡Gracias, ${nombre}! Tu consulta sobre "${servicio}" ha sido registrada correctamente.`;
+        estado.classList.remove('d-none');
+        estado.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+        form.reset();
+      });
+    })();
+  </script>
+</body>
+</html>

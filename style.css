@@ -1,0 +1,91 @@
+/* Estilos personalizados - Evaluación Final Desarrollo Web */
+
+:root {
+  --color-primario: #0d6efd;
+  --color-oscuro: #111827;
+  --color-acento: #0dcaf0;
+  --color-texto: #1f2937;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--color-texto);
+  line-height: 1.6;
+}
+
+/* Enlace de salto accesible al navegar con teclado (Tab) */
+.skip-link {
+  position: absolute;
+  top: -50px;
+  left: 16px;
+  background-color: var(--color-acento);
+  color: #000000;
+  font-weight: 700;
+  padding: 10px 16px;
+  border-radius: 6px;
+  z-index: 2000;
+  text-decoration: none;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 12px;
+}
+
+/* Indicador de foco claro para accesibilidad */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--color-acento);
+  outline-offset: 2px;
+}
+
+/* Sección Hero */
+.hero-section {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+/* Limitar ancho de párrafos centrados para mejorar legibilidad */
+.max-w-600 {
+  max-width: 600px;
+}
+
+/* Tarjetas de servicios con microinteracción suave */
+.servicio-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 0.75rem;
+}
+
+.servicio-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.icono-servicio {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background-color: rgba(13, 110, 253, 0.12);
+  color: var(--color-primario);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+/* Ajuste de contraste en enlaces de navegación */
+.navbar-dark .navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.navbar-dark .navbar-nav .nav-link:hover,
+.navbar-dark .navbar-nav .nav-link.active {
+  color: var(--color-acento);
+}
